@@ -73,3 +73,7 @@ Open the **Local URL** printed in the terminal, usually `http://localhost:8501`.
 ## What to expect on startup
 
 The script sends a built-in demo question about India’s prime minister and prints the answer in the terminal before it draws the chat interface. Streamlit reruns the script when you submit a message, so the demo runs again and uses additional API requests. If the page fails before the chat box appears, check that both keys are set in `.env`, that your Groq account can use `openai/gpt-oss-20b`, and that the relevant service has quota available. Restart Streamlit after changing the keys.
+
+## Screenshots 
+
+<img width="964" height="815" alt="image" src="https://github.com/user-attachments/assets/2cb17e46-81a3-4577-a863-b5d98a9ce864" />
