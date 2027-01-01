@@ -59,13 +59,13 @@ SERPER_API_KEY=your_serper_key_here
 **Windows PowerShell**
 
 ```powershell
-.\.venv\Scripts\python.exe -m streamlit run 3_QNA_BOT_GROQ.py
+.\.venv\Scripts\python.exe -m streamlit run QNA_BOT_GROQ.py
 ```
 
 **macOS or Linux**
 
 ```sh
-./.venv/bin/python -m streamlit run 3_QNA_BOT_GROQ.py
+./.venv/bin/python -m streamlit run QNA_BOT_GROQ.py
 ```
 
 Open the **Local URL** printed in the terminal, usually `http://localhost:8501`. Try “Search for the latest stable Python release,” followed by “When was that version released?” Press **Ctrl+C** in the terminal to stop the server.
